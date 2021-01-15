@@ -15,3 +15,11 @@
 
 
 ![my bike](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFZKkHeGJATUMTSYSzhYy0u7re9ttoSYup4Q&usqp=CAU)
+
+![my bike](![car](https://github.com/Preetam-123/Project-1.git))
+
+|sl.no|place|day|
+|-----|-----|------|
+|1|leh|sunday|
+|2|manali|tuesday|
+
